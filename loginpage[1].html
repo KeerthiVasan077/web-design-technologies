@@ -2,42 +2,118 @@
 <html>
 <head>
     <title>Secure Login Area</title>
-</head>
-<body bgcolor="#f0f0f0">
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #f0f0f0;
+            font-family: system-ui, sans-serif;
+        }
 
-    <center>
+        .card {
+            background: #fff;
+            padding: 32px;
+            border-radius: 8px;
+            box-shadow: 0 2px 12px rgba(0,0,0,.08);
+            width: 320px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-top: 0;
+            color: #333;
+        }
+
+        fieldset {
+            border: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        legend {
+            font-weight: 600;
+            color: #555;
+            margin-bottom: 16px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 4px;
+            color: #444;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 14px;
+            box-sizing: border-box;
+            margin-bottom: 16px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background: #4a6cf7;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background: #3a5ce5;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 12px;
+            color: #4a6cf7;
+            font-size: 13px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
         <h2>Secure Area Access</h2>
-        
-        <!-- Using a table to control width without CSS -->
-        <table width="300" bgcolor="#ffffff" cellpadding="20" border="1">
-            <tr>
-                <td>
-                    <fieldset>
-                        <legend>Login</legend>
-                        <form action="#" method="POST">
-                            <p>
-                                <label for="username">Username:</label><br>
-                                <input type="text" id="username" name="username" required>
-                            </p>
-                            
-                            <p>
-                                <label for="password">Password:</label><br>
-                                <input type="password" id="password" name="password" required>
-                            </p>
-                            
-                            <p>
-                                <input type="submit" value="Login">
-                            </p>
-                            
-                            <p>
-                                <a href="#">Forgot password?</a>
-                            </p>
-                        </form>
-                    </fieldset>
-                </td>
-            </tr>
-        </table>
-    </center>
+
+        <fieldset>
+            <legend>Login</legend>
+            <form action="#" method="POST">
+                <p>
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </p>
+
+                <p>
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </p>
+
+                <p>
+                    <input type="submit" value="Login">
+                </p>
+
+                <p>
+                    <a href="#">Forgot password?</a>
+                </p>
+            </form>
+        </fieldset>
+    </div>
 
 </body>
-</html>
+</html>   s

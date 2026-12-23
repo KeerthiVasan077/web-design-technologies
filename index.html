@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Airline Information</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    th { background-color: #004080; color: white; }
+  </style>
+</head>
+<body>
+
+  <h2>Flight Schedule</h2>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Airline Number</th>
+        <th>Airline Name</th>
+        <th>Destination</th>
+        <th>Ticket Price (₹)</th>
+        <th>Date of Journey</th>
+        <th>Time of Journey</th>
+      </tr>
+    </thead>
+    <tbody id="flightTable"></tbody>
+  </table>
+
+  <script>
+    // Fetch data from the REST API endpoint
+    fetch("airlines.json")
+      .then(response => response.json()) // Parse JSON response
+      .then(flights => {
+        let rows = "";
+        for (let f of flights) {
+          rows += `<tr>
+            <td>${f.airlineNumber}</td>
+            <td>${f.airlineName}</td>
+            <td>${f.destination}</td>
+            <td>${f.ticketPrice}</td>
+            <td>${f.dateOfJourney}</td>
+            <td>${f.timeOfJourney}</td>
+          </tr>`;
+        }
+        document.getElementById("flightTable").innerHTML = rows;
+      })
+      .catch(error => console.error("Error fetching API:", error));
+  </script>
+
+</body>
+</html>

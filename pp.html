@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+  <h2>Product Catalog</h2>
+
+  <table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+      <th>Product ID</th>
+      <th>Product Name</th>
+      <th>Category</th>
+      <th>Price (₹)</th>
+      <th>Quantity</th>
+      <th>Manufacturer</th>
+    </tr>
+    <tbody id="catalog"></tbody>
+  </table>
+
+  <script>
+    // 1. JSON Data
+    const jsonData = `[
+      {"id": "P101", "name": "Wireless Mouse", "cat": "Electronics", "price": 799, "qty": 45, "mfg": "Logitech"},
+      {"id": "P102", "name": "Mechanical Keyboard", "cat": "Electronics", "price": 3499, "qty": 20, "mfg": "Keychron"},
+      {"id": "P103", "name": "Ergonomic Chair", "cat": "Furniture", "price": 12500, "qty": 8, "mfg": "Green Soul"},
+      {"id": "P104", "name": "Stainless Steel Bottle", "cat": "Kitchen", "price": 499, "qty": 100, "mfg": "Milton"}
+    ]`;
+
+    // 2. Parse JSON
+    const products = JSON.parse(jsonData);
+
+    // 3. Display in Table
+    let rows = "";
+    for (let p of products) {
+      rows += `<tr>
+        <td>${p.id}</td>
+        <td>${p.name}</td>
+        <td>${p.cat}</td>
+        <td>${p.price}</td>
+        <td>${p.qty}</td>
+        <td>${p.mfg}</td>
+      </tr>`;
+    }
+    document.getElementById("catalog").innerHTML = rows;
+  </script>
+
+</body>
+</html>

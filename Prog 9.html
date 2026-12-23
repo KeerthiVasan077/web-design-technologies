@@ -1,0 +1,33 @@
+<html>
+<body>
+
+<h2>Arrange Numbers</h2>
+
+Enter numbers:
+<input type="text" id="num">
+
+<button onclick="ascending()">Ascending</button>
+<button onclick="descending()">Descending</button>
+
+<p id="result"></p>
+
+<script>
+
+function ascending()
+{
+    var a = document.getElementById("num").value.split(",");
+    a.sort((x,y) => x-y);
+    document.getElementById("result").innerHTML = "Ascending Order: " + a;
+}
+
+function descending()
+{
+    var a = document.getElementById("num").value.split(",");
+    a.sort((x,y) => y-x);
+    document.getElementById("result").innerHTML = "Descending Order: " + a;
+}
+
+</script>
+
+</body>
+</html>

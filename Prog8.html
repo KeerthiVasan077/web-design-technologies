@@ -1,0 +1,55 @@
+
+<html>
+<head>
+<style>
+p {
+    position: absolute;
+    width: 200px;
+    height: 100px;
+    padding: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+}
+
+#p1 {
+    background-color: lightblue;
+    left: 50px;
+    top: 100px;
+}
+
+#p2 {
+    background-color: lightgreen;
+    left: 100px;
+    top: 150px;
+}
+
+#p3 {
+    background-color: pink;
+    left: 150px;
+    top: 200px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>Overlapping Paragraphs</h2>
+
+<p id="p1" onclick="move(this)">Paragraph 1</p>
+<p id="p2" onclick="move(this)">Paragraph 2</p>
+<p id="p3" onclick="move(this)">Paragraph 3</p>
+
+<script>
+function move(p)
+{
+    p.style.zIndex = 10;
+
+    setTimeout(function()
+    {
+        p.style.zIndex = 1;
+    }, 1000);
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<html>
+<head>
+<title>Background Properties</title>
+
+<style>
+body {
+    text-align: center; /* Centers the heading text */
+    background-image: url("img1.webp");    background-size: cover; 
+    background-attachment: fixed;
+    background-position: center;
+}
+
+div {
+    width: 250px;
+    height: 100px;
+    border: 2px solid black;
+    margin: 10px auto; /* Centers the div boxes horizontally */
+    background-image: url("eldenwallpaper.jpeg");
+    background-size: 50px 50px;
+    background-color: rgba(255, 255, 255, 0.8); 
+}
+
+.one { background-repeat: repeat-x; }
+.two { background-repeat: repeat-y; }
+.three { background-repeat: repeat; }
+.four { background-repeat: no-repeat; }
+
+</style>
+</head>
+
+<body>
+
+<h2>CSS Background Properties</h2>
+
+<h3>1. Repeat Horizontal</h3>
+<div class="one"></div>
+
+<h3>2. Repeat Vertical</h3>
+<div class="two"></div>
+
+<h3>3. Repeat Both Directions</h3>
+<div class="three"></div>
+
+<h3>4. No Repeat</h3>
+<div class="four"></div>
+
+</body>
+</html>

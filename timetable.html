@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            padding: 30px;
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background-color: white;
+        }
+        th, td {
+            border: 2px solid #333;
+            padding: 15px;
+            text-align: center;
+        }
+        th {
+            background-color: #2980b9;
+            color: white;
+        }
+        th.day-col {
+            background-color: #34495e;
+            width: 150px;
+        }
+        .lunch-break {
+            background-color: #e74c3c;
+            color: white;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            letter-spacing: 3px;
+        }
+        .lab-session {
+            background-color: #f39c12;
+            color: white;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Weekly Class Timetable</h2>
+    <table>
+        <tr>
+            <th class="day-col">Day \ Time</th>
+            <th>09:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 01:00</th>
+            <th>01:00 - 02:00</th>
+        </tr>
+        <tr>
+            <th class="day-col">Monday</th>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <!-- rowspan="5" spans the lunch break vertically down all 5 days -->
+            <td rowspan="5" class="lunch-break">LUNCH BREAK</td>
+            <td>Chemistry</td>
+            <td>History</td>
+        </tr>
+        <tr>
+            <th class="day-col">Tuesday</th>
+            <!-- colspan="2" spans the lab horizontally across 2 time slots -->
+            <td colspan="2" class="lab-session">Science Lab (2 Hrs)</td>
+            <!-- Lunch cell is skipped here due to Monday's rowspan -->
+            <td>English</td>
+            <td>Computer Sci</td>
+        </tr>
+        <tr>
+            <th class="day-col">Wednesday</th>
+            <td>English</td>
+            <td>Geography</td>
+            <td>Physical Ed.</td>
+            <td>Biology</td>
+        </tr>
+        <tr>
+            <th class="day-col">Thursday</th>
+            <td>History</td>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <td>Music</td>
+        </tr>
+        <tr>
+            <th class="day-col">Friday</th>
+            <td>Computer Sci</td>
+            <td>Art & Design</td>
+            <td>Mathematics</td>
+            <td>Economics</td>
+        </tr>
+    </table>
+
+</body>
+</html>

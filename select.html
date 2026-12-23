@@ -1,0 +1,69 @@
+<html>
+<head>
+<title>CSS Selectors</title>
+
+<style>
+
+/* Universal Selector */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* Page Background and Centering */
+body {
+    text-align: center;
+    background-color: #f4f6f9; /* A simple, soft grayish-blue */
+    padding: 20px;
+}
+
+/* ID Selector */
+#one {
+    color: blue;
+}
+
+/* Group Selector */
+h2, h3 {
+    color: green;
+}
+
+/* Element Selector */
+p {
+    color: red;
+}
+
+/* Class Selector */
+.details {
+    color: purple;
+}
+
+/* Descendant Selector */
+div p {
+    background-color: lightyellow;
+    padding: 10px;
+    border-radius: 5px;
+    display: inline-block; /* This keeps the yellow background wrapped tightly around the text instead of stretching across the screen */
+}
+
+</style>
+</head>
+
+<body>
+
+<h2 id="one">My Student Profile (ID Selector)</h2>
+
+<h2>About Me (Group Selector)</h2>
+
+<p>This is my first paragraph (Element Selector)</p>
+
+<h3>My Details</h3>
+
+<p class="details">Name: Steven</p>
+
+<p class="details">Branch: Computer Science</p>
+
+<div>
+<p>This shows us about all selectors.</p>
+</div>
+
+</body>
+</html>
